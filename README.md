@@ -88,31 +88,45 @@ This architecture ensures:
 
 The dashboard provides a real-time view of all three agents, the chokepoint status, and the evidence store.
 
-> **To add screenshots:** place PNG or JPG files in [`docs/screenshots/`](docs/screenshots/) and update the image paths below.
 
 ### Overview Panel
 
-![Dashboard Overview](docs/screenshots/dashboard-overview.png)
+<img width="2343" height="1626" alt="image" src="https://github.com/user-attachments/assets/96f08768-861d-4924-841a-1ca764885668" />
+
 *Full dashboard showing all three agents, chokepoint queue, and finding summary.*
 
 ### Agent Status View
 
-![Agent Status](docs/screenshots/agent-status.png)
+<img width="2502" height="1268" alt="image" src="https://github.com/user-attachments/assets/02f1c17d-44f7-49ad-9e56-9a140c79aa46" />
+
 *Per-agent status cards with live progress, task counts, and last-heartbeat timestamps.*
 
 ### Policy Chokepoint Queue
 
-![Chokepoint Queue](docs/screenshots/chokepoint-queue.png)
+<img width="2542" height="618" alt="image" src="https://github.com/user-attachments/assets/b326e04a-ba83-432b-8121-6e0a033a8c8d" />
+
+<img width="2372" height="576" alt="image" src="https://github.com/user-attachments/assets/4cfaa050-a129-4c45-841a-fa340fa24a8f" />
+
+<img width="1855" height="529" alt="image" src="https://github.com/user-attachments/assets/ebd8b469-7195-4169-adbc-9a0bf8936a7b" />
+
 *Pending and decided items in the policy enforcement queue, with approve/deny audit log.*
 
 ### Evidence Store
 
-![Evidence Store](docs/screenshots/evidence-store.png)
+<img width="2418" height="1691" alt="image" src="https://github.com/user-attachments/assets/41498574-8269-4c4a-9723-6f3b0aadc317" />
+<img width="2531" height="656" alt="image" src="https://github.com/user-attachments/assets/2fe6e040-646f-429b-97aa-44cd68c4f3ed" />
+
 *Searchable, timestamped evidence store with artifact previews and export options.*
 
 ### Finding Detail
 
-![Finding Detail](docs/screenshots/finding-detail.png)
+<img width="2467" height="768" alt="image" src="https://github.com/user-attachments/assets/e3a194ae-e6b6-4caa-9721-e038337ec96a" />
+Raw output
+<img width="2393" height="1244" alt="image" src="https://github.com/user-attachments/assets/0ef1b91f-a358-4d20-9f3d-242c5314300a" />
+Evidence
+<img width="2511" height="809" alt="image" src="https://github.com/user-attachments/assets/6edb6478-d1ec-419f-9f80-61db16fd4638" />
+Remediation
+
 *Drilldown view for a single finding: raw output, agent that produced it, policy decision, and remediation notes.*
 
 ---
